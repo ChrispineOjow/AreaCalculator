@@ -20,11 +20,7 @@ public class Main {
         return (float)Math.sqrt(semiPerimeter*(semiPerimeter - a)*(semiPerimeter - b)*(semiPerimeter - c));  //This is how we find the area
     }
 
-<<<<<<< HEAD
-    // The section above is for the area formulas
-    
-=======
->>>>>>> 0913cfb (Area Calculator)
+    // The section above is for the area formulas (Area Calculator)
 
 
     public static void main(String[] args) {
